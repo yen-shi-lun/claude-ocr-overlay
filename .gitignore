@@ -1,0 +1,43 @@
+# 個人偏好設定（不該共享）
+ocr-overlay/user-overrides.json
+
+# 自動產生的封存
+.archive/
+*.bak
+*.backup
+*-backup-*.txt
+
+# Node.js
+node_modules/
+package-lock.json
+npm-debug.log*
+.npm
+
+# 暫存檔
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# OS / IDE 產生
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OCR 工具暫存的截圖
+claude-ocr-overlay.png
+
+# Claude 桌面版的解壓縮殘留（如果有人複製進來）
+app.asar
+app.asar.extracted/
+app.asar.unpacked/
+app.asar.patched/
+app.asar.installed.check/
+
+# Windows PowerShell 的內部產出
+*.psd1.tmp
+
+# 個人化日誌
+*.log
+logs/

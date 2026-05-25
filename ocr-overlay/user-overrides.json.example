@@ -1,0 +1,15 @@
+{
+  "_comment": "個人偏好翻譯覆寫檔｜複製此檔為 user-overrides.json 後即會生效",
+  "_usage": "編輯後執行 dictionary/更新字典.bat 重新合併字典",
+
+  "_example_1": "以下是範例翻譯，您可以依個人偏好調整",
+
+  "New chat": "新對話",
+  "Artifacts": "成品",
+  "Pinned": "釘選",
+  "Message Claude": "傳訊息給 Claude",
+
+  "_example_2": "若想讓某英文保留不翻譯，將值設為與 key 相同即可",
+
+  "Cowork": "協作"
+}

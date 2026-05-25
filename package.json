@@ -1,0 +1,31 @@
+{
+  "name": "claude-ocr-overlay",
+  "version": "1.0.0",
+  "description": "Floating overlay translator for Claude Desktop using Windows OCR | 透過 Windows OCR 為 Claude 桌面版提供即時繁體中文翻譯浮層",
+  "scripts": {
+    "update-dict": "node dictionary/update-dict.js",
+    "check": "node dictionary/update-dict.js --check"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yen-shi-lun/claude-ocr-overlay.git"
+  },
+  "keywords": [
+    "claude",
+    "anthropic",
+    "ocr",
+    "overlay",
+    "translation",
+    "traditional-chinese",
+    "zh-tw",
+    "i18n",
+    "windows"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "os": [
+    "win32"
+  ]
+}

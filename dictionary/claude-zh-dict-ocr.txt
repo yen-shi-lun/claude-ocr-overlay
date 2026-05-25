@@ -1,0 +1,2556 @@
+# Claude Desktop 完整 UI 翻譯字典
+# 共 851 條，依英文長度由長到短排序
+# 自動生成於 2026/5/25 上午8:17:10
+
+Bypass all permission checks and let Claude work uninterrupted. This works well for workflows like fixing lint errors or generating boilerplate code. Letting Claude run arbitrary commands is risky and can result in data loss, system corruption, or data exfiltration (e.g., via prompt injection attacks). See best practices for safe usage
+略過所有權限檢查，讓 Claude 不被打擾地執行。適用於修正 lint 錯誤或產生樣板程式碼。讓 Claude 執行任意指令有風險，可能造成資料遺失、系統損毀或資料外洩（例如透過 prompt 注入攻擊）。請參考安全使用最佳實務
+
+Allow Claude to automatically classify sessions as blocked, ready for review, or done. Classifying sessions counts towards your plan usage. Applies to new sessions.
+允許 Claude 自動將工作階段分類為「卡住」、「待審核」或「完成」。分類動作會計入您的方案用量，僅套用於新工作階段。
+
+Bring relevant context and data from another AI provider to Claude. We'll provide a prompt you can use to fetch the memory from your other account.
+從其他 AI 服務帶入相關內容和資料到 Claude。我們會提供一段提示語讓您從另一個帳戶取得記憶。
+
+Claude can execute code on a server and create and edit docs, spreadsheets, presentations, PDFs, and data reports. Required for skills.
+Claude 可以在伺服器上執行程式碼，並建立和編輯文件、試算表、簡報、PDF 與資料報告。技能功能需要此項。
+
+Allow Claude to remember relevant context from your chats. This setting controls memory for both chats and projects.
+允許 Claude 記住對話中的相關內容。此設定同時控制對話與專案的記憶。
+
+Automatically connect new local sessions to Remote Control so you can continue them from the CLI or claude.ai/code.
+自動將新的本機工作階段連接到遠端控制，讓您可以從命令列或 claude.ai/code 繼續操作。
+
+Allow Claude to generate interactive visualizations, charts, and diagrams directly in the conversation.
+允許 Claude 在對話中直接產生互動式視覺化、圖表與圖示。
+
+Let Claude surface connectors from the directory that may be relevant to your conversation.
+讓 Claude 從目錄中找出可能與您對話相關的連接器。
+
+Generate code, documents, and designs in a dedicated window alongside your conversation.
+在對話旁的獨立視窗中產生程式碼、文件與設計。
+
+Claude will keep these in mind across chats and Cowork within Anthropic's guidelines.
+Claude 會在所有對話與協作中遵循這些指示（在 Anthropic 使用準則範圍內）。
+
+Get notified when Claude has finished a response. Useful for long-running tasks.
+當 Claude 完成回應時通知您。適合長時間執行的任務。
+
+Claude can choose to notify you about important updates from a Code session.
+Claude 可以在程式碼工作階段中有重要更新時通知您。
+
+Build apps and interactive documents that use Claude inside the artifact.
+建立可在成品中使用 Claude 的應用程式與互動式文件。
+
+Allow Claude to use the analysis tool to write and run code privately.
+允許 Claude 使用分析工具私下撰寫並執行程式碼。
+
+Font for the Claude Code interface — menus, sidebar, and chat.
+Claude Code 介面使用的字型 — 選單、側邊欄、對話。
+
+Controls how connector tools are loaded in new conversations.
+控制新對話中如何載入連接器工具。
+
+Get notified when Claude needs your permission to run a tool.
+當 Claude 需要您授權執行工具時通知您。
+
+e.g. ask clarifying questions before giving detailed answers
+例如：在給予詳細回答前先詢問釐清問題
+
+Help improve Claude by allowing us to use your conversations
+允許我們使用您的對話來協助改進 Claude
+
+Allow Anthropic to use your conversations to improve Claude
+允許 Anthropic 使用您的對話來改進 Claude
+
+Keep Claude running in the background when window is closed
+關閉視窗後讓 Claude 在背景繼續執行
+
+Allow Claude to search for relevant details in past chats.
+允許 Claude 在過往對話中搜尋相關細節。
+
+Use a darker, near-black background when dark mode is on.
+深色模式時使用更深、接近全黑的背景。
+
+Get notified when Claude needs permission to run a tool.
+當 Claude 需要權限執行工具時通知您。
+
+Allow Claude to search the web for current information.
+允許 Claude 搜尋網路取得最新資訊。
+
+Set a custom monospace font for code and terminal.
+設定程式碼與終端機用的等寬字型。
+
+Allow Anthropic to use your data for training
+允許 Anthropic 使用您的資料進行訓練
+
+Run coding task in bypass permissions mode?
+以略過權限模式執行程式設計任務？
+
+Your data will not be used to train models
+您的資料不會用於訓練模型
+
+Size of the conversation transcript text.
+對話內容文字的大小。
+
+Use hardware acceleration when available
+可用時使用硬體加速
+
+Cloud code execution and file creation
+雲端程式碼執行與檔案建立
+
+Are you sure you want to delete this?
+您確定要刪除嗎？
+
+Import memory from other AI providers
+從其他 AI 服務匯入記憶
+
+Generate memory from chat history
+從對話歷史產生記憶
+
+See best practices for safe usage
+查看安全使用最佳實務
+
+Code execution and file creation
+程式碼執行與檔案建立
+
+Enable remote control by default
+預設啟用遠端控制
+
+What can I help you with today?
+今天我能為您做什麼？
+
+You've reached your usage limit
+您已達到使用上限
+
+Allow Claude to search the web
+允許 Claude 搜尋網路
+
+Allow uploading files to chats
+允許在對話中上傳檔案
+
+What best describes your work?
+您的工作領域是？
+
+Allow bypass permissions mode
+允許略過權限模式
+
+This action cannot be undone.
+此操作無法復原。
+
+Start Claude when you log in
+登入時啟動 Claude
+
+What should Claude call you?
+Claude 該如何稱呼您？
+
+Improve Claude for everyone
+協助改進 Claude
+
+A new version is available
+有新版本可用
+
+Auto-approve safe commands
+自動核准安全指令
+
+Coming soon to your region
+即將在您的地區推出
+
+How long we keep your data
+我們保留您資料的時間
+
+Search and reference chats
+搜尋並參考過往對話
+
+This action requires admin
+此操作需要管理員權限
+
+Use Claude in your browser
+在瀏覽器中使用 Claude
+
+Delete this conversation?
+刪除此對話？
+
+How can I help you today?
+今天我能為您做什麼？
+
+Manage trusted workspaces
+管理受信任的工作區
+
+Schedule a recurring task
+排程例行任務
+
+Test only - please ignore
+測試項目 - 請忽略
+
+Two-factor authentication
+雙重驗證
+
+What can I help you with?
+我能幫您什麼？
+
+Code permission requests
+程式碼權限請求
+
+Delete all conversations
+刪除所有對話
+
+Drag and drop files here
+將檔案拖放至此
+
+Enable extended thinking
+啟用延伸思考
+
+High-contrast dark theme
+高對比深色主題
+
+Regenerate this response
+重新生成此回應
+
+Remember window position
+記住視窗位置
+
+Sign out of all sessions
+登出所有工作階段
+
+You have unsaved changes
+您有未儲存的變更
+
+Bypass permissions mode
+略過權限模式
+
+Classify session states
+自動分類工作階段狀態
+
+Clear all conversations
+清除所有對話
+
+Enable Claude in Chrome
+啟用 Claude 網頁版整合
+
+Enter verification code
+輸入驗證碼
+
+Get apps and extensions
+取得應用程式與擴充功能
+
+Instructions for Claude
+給 Claude 的指示
+
+Set custom instructions
+設定自訂指示
+
+Allow background tasks
+允許背景任務
+
+Anthropic's guidelines
+Anthropic 使用準則
+
+Load tools when needed
+依需要載入工具
+
+No internet connection
+沒有網路連線
+
+View and manage memory
+檢視並管理記憶
+
+You'll need to sign in
+您需要登入
+
+Acceptable use policy
+可接受使用政策
+
+Currently unavailable
+目前無法使用
+
+Desktop notifications
+桌面通知
+
+Downloading Update...
+下載更新中...
+
+Enable developer mode
+啟用開發者模式
+
+Hardware acceleration
+硬體加速
+
+Inline visualizations
+內嵌視覺化
+
+Message limit reached
+已達訊息上限
+
+Notification settings
+通知設定
+
+Open extension folder
+開啟擴充功能資料夾
+
+Task ready for review
+任務待審核
+
+This may take a while
+這可能需要一些時間
+
+Type / to show skills
+輸入 / 顯示技能
+
+Unsupported file type
+不支援的檔案格式
+
+Update payment method
+更新付款方式
+
+AI-powered artifacts
+AI 驅動的成品
+
+Conversation history
+對話歷史
+
+Enable notifications
+啟用通知
+
+Installed extensions
+已安裝的擴充功能
+
+Installing update...
+安裝更新中...
+
+No conversations yet
+尚無對話
+
+Open developer tools
+開啟開發者工具
+
+Response completions
+回應完成
+
+Search conversations
+搜尋對話
+
+Something went wrong
+發生錯誤
+
+Transcript text size
+對話文字大小
+
+Trust this directory
+信任此目錄
+
+Trust this workspace
+信任此工作區
+
+Auto-pause sessions
+自動暫停工作階段
+
+Cancel subscription
+取消訂閱
+
+Connected to Chrome
+已連接 Chrome
+
+Connector discovery
+連接器探索
+
+Custom instructions
+自訂指示
+
+Daily limit reached
+已達每日上限
+
+Delete conversation
+刪除對話
+
+e.g. JetBrains Mono
+例如 JetBrains Mono
+
+Email notifications
+電子郵件通知
+
+Help improve Claude
+協助改進 Claude
+
+Manage subscription
+管理訂閱
+
+Project description
+專案描述
+
+Regenerate response
+重新生成回應
+
+Remove from project
+從專案移除
+
+Required for skills
+技能功能需要此項
+
+Sign out everywhere
+登出所有裝置
+
+Sound notifications
+聲音通知
+
+Syntax highlighting
+語法強調
+
+Updated 19 days ago
+19 天前更新
+
+Add payment method
+新增付款方式
+
+Allow file uploads
+允許檔案上傳
+
+Ask before running
+執行前詢問
+
+Choose data folder
+選擇資料夾
+
+Code notifications
+程式碼通知
+
+Download your data
+下載您的資料
+
+Downloading update
+下載更新中
+
+Extension settings
+擴充功能設定
+
+Keyboard shortcuts
+鍵盤快捷鍵
+
+Mute notifications
+靜音通知
+
+New coding session
+新增程式碼工作階段
+
+New cowork session
+新增協作工作階段
+
+Notification sound
+通知音效
+
+Pending invitation
+邀請待回覆
+
+Permanently delete
+永久刪除
+
+Push notifications
+推播通知
+
+Rate this response
+評價此回應
+
+Relaunch to update
+重新啟動以更新
+
+Trusted workspaces
+受信任的工作區
+
+View documentation
+檢視文件
+
+Web search results
+網路搜尋結果
+
+Write/delete tools
+寫入/刪除工具
+
+You are up to date
+您已是最新版本
+
+A few seconds ago
+幾秒前
+
+An error occurred
+發生錯誤
+
+Browse connectors
+瀏覽連接器
+
+Browse extensions
+瀏覽擴充功能
+
+Cancel invitation
+取消邀請
+
+Check for updates
+檢查更新
+
+Check for Updates
+檢查更新
+
+Current directory
+目前目錄
+
+Default workspace
+預設工作區
+
+Disable extension
+停用擴充功能
+
+Download artifact
+下載產出物
+
+Extended thinking
+延伸思考
+
+From Google Drive
+來自 Google 雲端硬碟
+
+From your library
+來自您的資料庫
+
+Install extension
+安裝擴充功能
+
+Install in Chrome
+在 Chrome 中安裝
+
+Installing update
+安裝更新中
+
+Launch on startup
+開機時啟動
+
+Manage connectors
+管理連接器
+
+Manage extensions
+管理擴充功能
+
+Message Claude...
+傳送訊息給 Claude...
+
+Next billing date
+下次計費日
+
+Open command menu
+開啟指令選單
+
+Project knowledge
+專案知識庫
+
+Reload extensions
+重新載入擴充功能
+
+Resend invitation
+重新傳送邀請
+
+Reset to defaults
+重設為預設值
+
+Resets in 2 hours
+2 小時後重設
+
+Restart to update
+重新啟動以更新
+
+Run in background
+在背景執行
+
+Searching the web
+搜尋網路中
+
+Sensitive content
+敏感內容
+
+Snooze for 1 hour
+延後 1 小時
+
+Suggest a feature
+建議功能
+
+Switch to monthly
+切換為月繳
+
+Take a screenshot
+擷取畫面
+
+Trust this folder
+信任此資料夾
+
+Usage this period
+本期用量
+
+Verification code
+驗證碼
+
+Welcome to Claude
+歡迎使用 Claude
+
+Working directory
+工作目錄
+
+Account settings
+帳戶設定
+
+Background tasks
+背景任務
+
+Chrome extension
+Chrome 擴充功能
+
+Claude in Chrome
+Claude 網頁版整合
+
+Confirm password
+確認密碼
+
+Connection error
+連線錯誤
+
+Enable extension
+啟用擴充功能
+
+Mark all as read
+全部標示為已讀
+
+Minimize to tray
+最小化到系統匣
+
+No results found
+找不到結果
+
+Personal account
+個人帳戶
+
+Please try again
+請再試一次
+
+Previous 30 days
+過去 30 天
+
+Privacy settings
+隱私設定
+
+Ready for review
+待審核
+
+Remove extension
+移除擴充功能
+
+Search artifacts
+搜尋產出物
+
+Searched the web
+已搜尋網路
+
+Sign in required
+需要登入
+
+Switch to annual
+切換為年繳
+
+Terms of service
+服務條款
+
+Tokens remaining
+剩餘 Token
+
+Tool access mode
+工具存取模式
+
+Tool permissions
+工具權限
+
+Update available
+有可用更新
+
+Update extension
+更新擴充功能
+
+Upgrade for more
+升級以獲得更多
+
+Usage this month
+本月用量
+
+Active sessions
+作用中工作階段
+
+Anthropic Serif
+Anthropic Serif（襯線體）
+
+billed annually
+按年計費
+
+Billing details
+帳單明細
+
+Billing history
+帳單紀錄
+
+Change password
+變更密碼
+
+Click to upload
+點擊上傳
+
+Code appearance
+程式碼外觀
+
+Connection lost
+連線中斷
+
+Contact support
+聯絡支援
+
+Cowork settings
+協作設定
+
+Custom schedule
+自訂排程
+
+Developer tools
+開發者工具
+
+Discard changes
+捨棄變更
+
+Don't ask again
+不再詢問
+
+Drop files here
+將檔案拖放至此
+
+Enterprise plan
+Enterprise 方案
+
+Forgot password
+忘記密碼
+
+Message Claude…
+傳送訊息給 Claude…
+
+Nice to see you
+很高興見到您
+
+Open in VS Code
+在 VS Code 中開啟
+
+Open log folder
+開啟記錄資料夾
+
+Payment history
+付款紀錄
+
+Permission mode
+權限模式
+
+Previous 7 days
+過去 7 天
+
+Profile updated
+個人資料已更新
+
+Read-only tools
+唯讀工具
+
+Recent activity
+近期活動
+
+Reply to Claude
+回覆 Claude
+
+Report an issue
+回報問題
+
+Run coding task
+執行程式碼任務
+
+Search projects
+搜尋專案
+
+Session expired
+工作階段已過期
+
+Session timeout
+工作階段逾時
+
+Stop generating
+停止生成
+
+Test microphone
+測試麥克風
+
+Thinking longer
+較長思考時間
+
+Troubleshooting
+疑難排解
+
+Unsaved changes
+未儲存的變更
+
+Verbose logging
+詳細記錄
+
+Window position
+視窗位置
+
+Active devices
+作用中裝置
+
+Add to project
+加入專案
+
+Anthropic Sans
+Anthropic Sans（無襯線體）
+
+Best practices
+最佳實務
+
+billed monthly
+按月計費
+
+Card ending in
+卡號末四碼
+
+Choose a model
+選擇模型
+
+Clear all data
+清除所有資料
+
+Coding session
+程式碼工作階段
+
+Create project
+建立專案
+
+Create routine
+建立例行任務
+
+Data retention
+資料保留
+
+Delete account
+刪除帳戶
+
+Delete message
+刪除訊息
+
+Delete project
+刪除專案
+
+Developer mode
+開發者模式
+
+Do not disturb
+請勿打擾
+
+Enter password
+輸入密碼
+
+File too large
+檔案過大
+
+From clipboard
+從剪貼簿
+
+Good afternoon
+午安
+
+Hide from dock
+從 Dock 隱藏
+
+Hide reasoning
+隱藏推理過程
+
+Improve Claude
+改進 Claude
+
+In bypass mode
+在略過模式下
+
+Interface font
+介面字型
+
+Live artifacts
+即時產出物
+
+Load all tools
+載入所有工具
+
+Local sessions
+本機工作階段
+
+Message Claude
+傳送訊息給 Claude
+
+Needs approval
+需要核准
+
+Open in editor
+在編輯器中開啟
+
+Payment method
+付款方式
+
+Privacy policy
+隱私權政策
+
+Remote Control
+遠端控制
+
+Report content
+回報內容
+
+Reset password
+重設密碼
+
+Save and close
+儲存並關閉
+
+Settings reset
+設定已重設
+
+Settings saved
+設定已儲存
+
+Share artifact
+分享產出物
+
+Show reasoning
+顯示推理過程
+
+Type a message
+輸入訊息
+
+Upgrade to Pro
+升級為 Pro
+
+View changelog
+檢視更新紀錄
+
+Voice settings
+語音設定
+
+Workspace name
+工作區名稱
+
+Add connector
+新增連接器
+
+Add workspace
+新增工作區
+
+Always on top
+永遠在最上層
+
+Analysis tool
+分析工具
+
+Are you sure?
+您確定嗎？
+
+Billing cycle
+計費週期
+
+Choose folder
+選擇資料夾
+
+Compare plans
+比較方案
+
+Conversations
+對話
+
+Cookie policy
+Cookie 政策
+
+Copy artifact
+複製產出物
+
+Data controls
+資料控制
+
+Default agent
+預設代理
+
+Default model
+預設模型
+
+Default tools
+預設工具
+
+Documentation
+文件
+
+Drag and drop
+拖放
+
+Edit artifact
+編輯產出物
+
+Email address
+電子郵件地址
+
+Generating...
+生成中...
+
+Good response
+回應很好
+
+Hide thinking
+隱藏思考過程
+
+Most balanced
+最平衡
+
+Most powerful
+最強大
+
+Move to trash
+移到垃圾桶
+
+Network error
+網路錯誤
+
+None selected
+未選擇
+
+Not available
+無法使用
+
+Not connected
+未連接
+
+Notifications
+通知
+
+of your limit
+配額已用
+
+Open artifact
+開啟產出物
+
+Processing...
+處理中...
+
+Read the docs
+查看說明文件
+
+Revoke access
+撤銷存取權
+
+Scheduled for
+排程於
+
+See all plans
+查看所有方案
+
+Send feedback
+傳送意見回饋
+
+Show commands
+顯示指令
+
+Show thinking
+顯示思考過程
+
+Skip this run
+略過此次執行
+
+System prompt
+系統提示
+
+Task complete
+任務完成
+
+Update Claude
+更新 Claude
+
+View artifact
+檢視產出物
+
+Yes, continue
+是，繼續
+
+A minute ago
+1 分鐘前
+
+Activity log
+活動紀錄
+
+Add reaction
+新增反應
+
+Always allow
+永遠允許
+
+Ask anything
+盡情提問
+
+Attach files
+附加檔案
+
+Attach image
+附加圖片
+
+Bad response
+回應不佳
+
+Beta feature
+測試版功能
+
+Browse files
+瀏覽檔案
+
+Capabilities
+功能
+
+Change model
+變更模型
+
+Choose files
+選擇檔案
+
+Choose model
+選擇模型
+
+Claude Light
+Claude Light（淺色）
+
+Copy message
+複製訊息
+
+Current plan
+目前方案
+
+Deselect all
+取消全選
+
+Disconnected
+已中斷
+
+Display name
+顯示名稱
+
+Edit message
+編輯訊息
+
+Edit profile
+編輯個人資料
+
+Experimental
+實驗性
+
+File uploads
+檔案上傳
+
+Good evening
+晚安
+
+Good morning
+早安
+
+hide details
+隱藏詳細
+
+Instructions
+指示
+
+Integrations
+整合
+
+Mark as read
+標示為已讀
+
+Member since
+加入時間
+
+Most popular
+最熱門
+
+Needs review
+需要審核
+
+New password
+新密碼
+
+No chats yet
+尚無對話
+
+Notification
+通知
+
+Old password
+舊密碼
+
+Organization
+組織
+
+Project name
+專案名稱
+
+Quick search
+快速搜尋
+
+Quick switch
+快速切換
+
+Rate limited
+已達使用上限
+
+Reconnecting
+重新連線中
+
+Report a bug
+回報問題
+
+Report issue
+回報問題
+
+Required for
+需要
+
+Reset window
+重設視窗
+
+Running task
+執行中的任務
+
+Save changes
+儲存變更
+
+Save profile
+儲存個人資料
+
+Search chats
+搜尋對話
+
+See examples
+查看範例
+
+Send message
+傳送訊息
+
+show details
+顯示詳細
+
+Show in dock
+顯示在 Dock
+
+Signed in as
+登入身分
+
+Start import
+開始匯入
+
+Subscription
+訂閱
+
+Total tokens
+總 Token 數
+
+Update ready
+更新就緒
+
+Upgrade plan
+升級方案
+
+Upload files
+上傳檔案
+
+Voice output
+語音輸出
+
+Welcome back
+歡迎回來
+
+Always deny
+永遠拒絕
+
+An hour ago
+1 小時前
+
+Attach file
+附加檔案
+
+Cancel plan
+取消方案
+
+Change plan
+變更方案
+
+Choose file
+選擇檔案
+
+Claude Code
+Claude Code
+
+Claude Dark
+Claude Dark（深色）
+
+Claude Free
+Claude 免費版
+
+Claude Team
+Claude Team
+
+Clear cache
+清除快取
+
+Coming soon
+即將推出
+
+Default off
+預設關閉
+
+Desktop app
+桌面應用程式
+
+Enter email
+輸入電子郵件
+
+Export data
+匯出資料
+
+Get started
+開始使用
+
+Get Started
+開始使用
+
+Get support
+取得協助
+
+Gift Claude
+贈送 Claude
+
+Help center
+說明中心
+
+In progress
+進行中
+
+Last active
+上次活動
+
+minutes ago
+分鐘前
+
+New project
+新增專案
+
+New routine
+新增例行任務
+
+New session
+新增工作階段
+
+Open Chrome
+開啟 Chrome
+
+Per-session
+每個工作階段
+
+Permanently
+永久
+
+Permissions
+權限
+
+Preferences
+偏好設定
+
+Reauthorize
+重新授權
+
+Recommended
+建議
+
+Resend code
+重新傳送驗證碼
+
+Runs weekly
+每週執行
+
+Settings...
+設定...
+
+Show skills
+顯示技能
+
+System font
+系統字型
+
+System tray
+系統匣
+
+Task failed
+任務失敗
+
+Thinking...
+思考中...
+
+Tokens used
+已使用 Token
+
+Unavailable
+無法使用
+
+Upgrade now
+立即升級
+
+Upload file
+上傳檔案
+
+Usage limit
+用量上限
+
+view source
+檢視原始碼
+
+Voice input
+語音輸入
+
+Voice speed
+語音速度
+
+Window size
+視窗大小
+
+You've used
+您已使用
+
+Always ask
+每次詢問
+
+Appearance
+外觀
+
+Best value
+最划算
+
+Brainstorm
+腦力激盪
+
+characters
+字元
+
+Claude Max
+Claude Max
+
+Claude Pro
+Claude Pro
+
+Configured
+已設定
+
+Connectors
+連接器
+
+Contact us
+聯絡我們
+
+Default on
+預設開啟
+
+Deprecated
+已淘汰
+
+Disconnect
+中斷連線
+
+Extensions
+擴充功能
+
+From Drive
+來自雲端硬碟
+
+Generating
+生成中
+
+Good night
+晚安
+
+Hey there,
+您好，
+
+Last month
+上個月
+
+learn more
+深入了解
+
+Learn more
+深入了解
+
+Life stuff
+生活
+
+Light mode
+淺色模式
+
+Loading...
+載入中...
+
+Microphone
+麥克風
+
+No results
+無結果
+
+No, cancel
+否，取消
+
+per minute
+每分鐘
+
+per second
+每秒
+
+Processing
+處理中
+
+Regenerate
+重新生成
+
+Runs daily
+每天執行
+
+Runs every
+每
+
+Sans Serif
+無襯線體
+
+Screenshot
+截圖
+
+Select all
+全選
+
+This month
+本月
+
+Up to date
+已是最新版本
+
+Web search
+網路搜尋
+
+What's new
+最新消息
+
+A day ago
+1 天前
+
+Add files
+新增檔案
+
+Artifacts
+產出物
+
+Authorize
+授權
+
+Available
+可用
+
+Cancelled
+已取消
+
+Chat font
+聊天字型
+
+Clear all
+全部清除
+
+Code font
+程式碼字型
+
+Community
+社群
+
+Completed
+已完成
+
+Configure
+設定
+
+Connected
+已連線
+
+Copy code
+複製程式碼
+
+Coworking
+協作中
+
+Customize
+自訂
+
+Dark mode
+深色模式
+
+Developer
+開發者
+
+Drop here
+拖放至此
+
+Duplicate
+複製
+
+Extension
+擴充功能
+
+Font size
+字型大小
+
+Free plan
+免費方案
+
+From file
+從檔案
+
+Full name
+全名
+
+Hey there
+您好
+
+hours ago
+小時前
+
+In review
+審核中
+
+Knowledge
+知識庫
+
+Last week
+上週
+
+Lifestyle
+生活
+
+Log level
+記錄等級
+
+Monospace
+等寬字型
+
+per month
+每月
+
+Reactions
+反應
+
+read less
+收起
+
+read more
+閱讀更多
+
+Recurring
+週期性
+
+Remaining
+剩餘
+
+Resets in
+將於 重設
+
+Resets on
+重設於
+
+Saving...
+儲存中...
+
+Scheduled
+已排程
+
+Settings…
+設定…
+
+Show less
+顯示更少
+
+Show logs
+顯示記錄
+
+Show more
+顯示更多
+
+Skip tour
+略過導覽
+
+Summarize
+摘要
+
+Team plan
+Team 方案
+
+Text size
+文字大小
+
+This week
+本週
+
+Translate
+翻譯
+
+Try again
+再試一次
+
+Unarchive
+取消封存
+
+Uninstall
+解除安裝
+
+unlimited
+無限制
+
+Unlimited
+無限制
+
+Workspace
+工作區
+
+Yesterday
+昨天
+
+Advanced
+進階
+
+Analysis
+分析
+
+Annually
+每年
+
+API docs
+API 文件
+
+Collapse
+收合
+
+Continue
+繼續
+
+Coworker
+協作者
+
+days ago
+天前
+
+Dispatch
+派送
+
+Download
+下載
+
+Feedback
+意見回饋
+
+Finished
+已完成
+
+From URL
+從網址
+
+Get help
+取得協助
+
+Get Help
+取得協助
+
+Get more
+取得更多
+
+Heads up
+請注意
+
+Inactive
+非作用中
+
+Invoices
+發票
+
+Just now
+剛剛
+
+Language
+語言
+
+Last run
+上次執行
+
+Learning
+學習
+
+Messages
+訊息
+
+New chat
+新增對話
+
+New task
+新增任務
+
+Next run
+下次執行
+
+No items
+無項目
+
+Optional
+選填
+
+per hour
+每小時
+
+per week
+每週
+
+per year
+每年
+
+Planning
+規劃
+
+Practice
+練習
+
+Previous
+上一步
+
+Pro plan
+Pro 方案
+
+Projects
+專案
+
+Received
+已收到
+
+Required
+必填
+
+Research
+研究
+
+Roleplay
+角色扮演
+
+Routines
+例行任務
+
+Run code
+執行程式碼
+
+Save 20%
+省 20%
+
+Schedule
+排程
+
+Security
+安全性
+
+selected
+已選擇
+
+Sessions
+工作階段
+
+Settings
+設定
+
+Shortcut
+快捷鍵
+
+Show all
+顯示全部
+
+Sign out
+登出
+
+Terminal
+終端機
+
+Thinking
+思考中
+
+Updating
+更新中
+
+View all
+查看全部
+
+view raw
+檢視原始
+
+Account
+帳戶
+
+Analyze
+分析
+
+Archive
+封存
+
+Billing
+帳單
+
+Blocked
+卡住
+
+Buttery
+Buttery（柔順）
+
+Caution
+注意
+
+Concise
+精簡
+
+Confirm
+確認
+
+Connect
+連接
+
+Default
+預設
+
+Disable
+停用
+
+Dismiss
+關閉
+
+Expires
+有效期限
+
+Explain
+解釋
+
+Fastest
+最快速
+
+General
+一般
+
+Help me
+幫我
+
+Install
+安裝
+
+Loading
+載入中
+
+Log out
+登出
+
+Members
+成員
+
+Monthly
+每月
+
+Offline
+離線
+
+options
+選項
+
+Pending
+等待中
+
+per day
+每天
+
+Preview
+預覽
+
+Privacy
+隱私
+
+Profile
+個人資料
+
+Project
+專案
+
+Reading
+讀取中
+
+Recents
+最近
+
+Recover
+恢復
+
+Refresh
+重新整理
+
+Restart
+重新啟動
+
+Restore
+還原
+
+Rounded
+Rounded（圓潤）
+
+Routine
+例行任務
+
+Run now
+立即執行
+
+Running
+執行中
+
+Sending
+傳送中
+
+Sign in
+登入
+
+Skipped
+已略過
+
+Speaker
+喇叭
+
+Success
+成功
+
+Updated
+更新於
+
+Upgrade
+升級
+
+Verbose
+詳細
+
+Visuals
+視覺化
+
+Warning
+警告
+
+Welcome
+歡迎
+
+Writing
+寫入中
+
+Active
+作用中
+
+Attach
+附加
+
+Avatar
+頭像
+
+Cancel
+取消
+
+Coding
+程式設計
+
+Cowork
+協作
+
+Create
+建立
+
+Custom
+自訂
+
+Delete
+刪除
+
+Enable
+啟用
+
+Expand
+展開
+
+Export
+匯出
+
+Failed
+失敗
+
+Filter
+篩選
+
+Glassy
+Glassy（清亮）
+
+Got it
+了解
+
+Import
+匯入
+
+Latest
+最新
+
+Legacy
+舊版
+
+Listen
+聆聽
+
+Medium
+中
+
+Member
+成員
+
+Memory
+記憶
+
+Normal
+標準
+
+Online
+線上
+
+option
+選項
+
+Out of
+共
+
+Output
+輸出
+
+Paused
+已暫停
+
+Pinned
+已釘選
+
+Reload
+重新載入
+
+Remove
+移除
+
+Rename
+重新命名
+
+Report
+回報
+
+Resets
+重設於
+
+Resume
+繼續
+
+Saving
+儲存中
+
+Search
+搜尋
+
+Select
+選擇
+
+Skills
+技能
+
+Snooze
+延後
+
+Stable
+穩定版
+
+Status
+狀態
+
+Submit
+提交
+
+System
+系統預設
+
+Tokens
+Token
+
+Type /
+輸入 /
+
+Unmute
+取消靜音
+
+Unstar
+取消星號
+
+Update
+更新
+
+Upload
+上傳
+
+Weekly
+每週
+
+Window
+視窗
+
+About
+關於
+
+Admin
+管理員
+
+Allow
+允許
+
+Apply
+套用
+
+Block
+封鎖
+
+Build
+建立
+
+Close
+關閉
+
+Daily
+每天
+
+Email
+電子郵件
+
+Empty
+空白
+
+Enter
+Enter
+
+Error
+錯誤
+
+Large
+大
+
+Learn
+學習
+
+Limit
+上限
+
+lines
+行
+
+Model
+模型
+
+Note:
+注意：
+
+Older
+更早
+
+Owner
+擁有者
+
+Paste
+貼上
+
+Pause
+暫停
+
+Press
+按
+
+Quota
+配額
+
+React
+回應
+
+Ready
+就緒
+
+Reply
+回覆
+
+Reset
+重設
+
+Retry
+重試
+
+Saved
+已儲存
+
+Serif
+襯線體
+
+Share
+分享
+
+Shift
+Shift
+
+Small
+小
+
+Space
+空白鍵
+
+stuff
+事項
+
+Tasks
+任務
+
+Theme
+主題
+
+Today
+今天
+
+Token
+Token
+
+Train
+訓練
+
+Unpin
+取消釘選
+
+Usage
+用量
+
+Voice
+語音
+
+words
+字詞
+
+Write
+寫作
+
+Airy
+Airy（輕快）
+
+Auto
+自動
+
+Back
+返回
+
+Beta
+測試版
+
+Busy
+忙碌
+
+Chat
+聊天
+
+Code
+程式碼
+
+Copy
+複製
+
+Ctrl
+Ctrl
+
+Deny
+拒絕
+
+Done
+完成
+
+Edit
+編輯
+
+Fast
+快
+
+Font
+字型
+
+Free
+免費版
+
+Idle
+閒置
+
+Info
+資訊
+
+Life
+生活
+
+Lush
+Lush（豐厚）
+
+Many
+許多
+
+More
+更多
+
+Move
+移動
+
+Mute
+靜音
+
+Next
+下一步
+
+None
+無
+
+Note
+注意
+
+Once
+一次
+
+Open
+開啟
+
+Plan
+方案
+
+Play
+播放
+
+Quit
+結束
+
+Read
+閱讀
+
+Redo
+重做
+
+Role
+角色
+
+Save
+省
+
+Send
+傳送
+
+Sent
+已傳送
+
+Skip
+略過
+
+Slow
+慢
+
+Some
+部分
+
+Sort
+排序
+
+Star
+加星號
+
+Stop
+停止
+
+Task
+任務
+
+Tip:
+提示：
+
+Tour
+導覽
+
+Undo
+復原
+
+Used
+已使用
+
+Add
+新增
+
+All
+全部
+
+Alt
+Alt
+
+CLI
+命令列
+
+Cmd
+Cmd
+
+Cut
+剪下
+
+Esc
+Esc
+
+FAQ
+常見問題
+
+New
+新
+
+Off
+關
+
+Pin
+釘選
+
+Pro
+Pro
+
+Ran
+已執行
+
+Run
+執行
+
+Tip
+提示
+
+Yes
+是
+
+No
+否
+
+of
+之
+
+OK
+確定
+
+On
+開
